@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Contact NavviCorp | Strategic Consulting & Digital Transformation
+    </title>
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="navvi.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="navvi.png" />
+    <link rel="shortcut icon" href="navvi.png" />
+    <link rel="apple-touch-icon" href="navvi.png" />
+    <meta name="msapplication-TileImage" content="navvi.png" />
+    <meta name="theme-color" content="#3A5068" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+      }
+
+      /* Enhanced Logo Styles */
+      .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .logo-img {
+        width: 40px;
+        height: 40px;
+        background: linear-gradient(135deg, #3a5068 0%, #1a2e3b 100%);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      /* Enhanced Contact Form Styles */
+      .contact-form {
+        background: #fff;
+        padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        position: relative;
+      }
+      
+      .contact-form::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(to right, #3b82f6, #8b5cf6);
+        border-radius: 12px 12px 0 0;
+      }
+
+      .form-group {
+        margin-bottom: 25px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #333;
+      }
+
+      .form-group label.required::after {
+        content: "*";
+        color: #e74c3c;
+        margin-left: 4px;
+      }
+
+      .form-control {
+        width: 100%;
+        padding: 14px 16px;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: all 0.3s;
+        background: #f8fafc;
+      }
+
+      .form-control:focus {
+        outline: none;
+        border-color: #3b82f6;
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        background: white;
+      }
+
+      textarea.form-control {
+        min-height: 150px;
+        resize: vertical;
+      }
+
+      .submit-btn {
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        color: white;
+        border: none;
+        padding: 16px 30px;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+      }
+
+      .submit-btn i {
+        margin-left: 8px;
+        transition: transform 0.3s;
+      }
+
+      .submit-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+      }
+
+      .submit-btn:hover i {
+        transform: translateX(5px);
+      }
+
+      /* Enhanced Contact Info */
+      .contact-info {
+        padding: 40px;
+        background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 100%);
+        border-radius: 12px;
+        color: white;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      .info-item {
+        display: flex;
+        margin-bottom: 30px;
+        transition: all 0.3s ease;
+      }
+      
+      .info-item:hover {
+        transform: translateX(5px);
+      }
+
+      .info-icon {
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 20px;
+        flex-shrink: 0;
+        backdrop-filter: blur(10px);
+        transition: all 0.3s ease;
+      }
+      
+      .info-item:hover .info-icon {
+        background: rgba(255, 255, 255, 0.3);
+        transform: scale(1.1);
+      }
+
+      .info-content h3 {
+        font-size: 18px;
+        margin-bottom: 5px;
+        color: white;
+      }
+
+      .info-content p {
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      /* Enhanced CTA Section */
+      .cta-section {
+        background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+        color: white;
+        padding: 80px 0;
+        position: relative;
+        overflow: hidden;
+      }
+      
+      .cta-section::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -10%;
+        width: 400px;
+        height: 400px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+      }
+      
+      .cta-section::after {
+        content: '';
+        position: absolute;
+        bottom: -30%;
+        left: -10%;
+        width: 300px;
+        height: 300px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+      }
+
+      /* Enhanced Footer */
+      .footer {
+          background: #1A2E3B;
+          color: white;
+          padding: 60px 0 30px;
+      }
+      
+      .footer-content {
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 30px;
+          margin-bottom: 40px;
+      }
+      
+      .footer-column h3 {
+          font-size: 18px;
+          margin-bottom: 20px;
+          color: #fff;
+          position: relative;
+          padding-bottom: 10px;
+      }
+      
+      .footer-column h3::after {
+          content: '';
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          width: 40px;
+          height: 3px;
+          background: #3b82f6;
+          border-radius: 2px;
+      }
+      
+      .footer-column p, .footer-column a {
+          color: #b0b7c3;
+          margin-bottom: 10px;
+          display: block;
+          text-decoration: none;
+          transition: all 0.3s;
+      }
+      
+      .footer-column a:hover {
+          color: #fff;
+          transform: translateX(5px);
+      }
+      
+      .social-links {
+          display: flex;
+          gap: 15px;
+          margin-top: 15px;
+      }
+      
+      .social-links a {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 40px;
+          height: 40px;
+          background: rgba(255,255,255,0.1);
+          border-radius: 50%;
+          transition: all 0.3s;
+      }
+      
+      .social-links a:hover {
+          background: #3A5068;
+          transform: translateY(-5px);
+      }
+      
+      .footer-bottom {
+          text-align: center;
+          padding-top: 30px;
+          border-top: 1px solid rgba(255,255,255,0.1);
+          color: #b0b7c3;
+          font-size: 14px;
+      }
+      
+      /* Enhanced Responsive */
+      @media (max-width: 992px) {
+          .contact-container {
+              grid-template-columns: 1fr;
+          }
+          
+          .footer-content {
+              grid-template-columns: repeat(2, 1fr);
+          }
+      }
+      
+      @media (max-width: 768px) {
+          .nav {
+              flex-direction: column;
+              gap: 20px;
+          }
+          
+          .nav-links {
+              gap: 20px;
+          }
+          
+          .hero h1 {
+              font-size: 36px;
+          }
+          
+          .footer-content {
+              grid-template-columns: 1fr;
+          }
+          
+          .contact-form, .contact-info {
+            padding: 30px 20px;
+          }
+          
+          .info-item {
+            flex-direction: column;
+            text-align: center;
+          }
+          
+          .info-icon {
+            margin-right: 0;
+            margin-bottom: 15px;
+            align-self: center;
+          }
+      }
+
+      /* AI Chatbot Styles */
+      .ai-chatbot-container {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 1000;
+        transition: transform 0.3s ease;
+      }
+
+      .ai-chatbot-toggle {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border: 3px solid white;
+      }
+
+      .ai-chatbot-toggle:hover {
+        transform: scale(1.1);
+        box-shadow: 0 12px 30px rgba(59, 130, 246, 0.6);
+      }
+
+      .ai-chatbot-toggle img {
+        width: 60%;
+        height: 60%;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .ai-chatbot-window {
+        position: absolute;
+        bottom: 90px;
+        right: 0;
+        width: 350px;
+        height: 500px;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        display: none;
+        flex-direction: column;
+        overflow: hidden;
+        border: 1px solid #e2e8f0;
+      }
+
+      .ai-chatbot-window.active {
+        display: flex;
+        animation: slideUp 0.3s ease;
+      }
+
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .ai-chatbot-header {
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        color: white;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .ai-chatbot-header img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid white;
+      }
+
+      .ai-chatbot-header-info h3 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 600;
+      }
+
+      .ai-chatbot-header-info p {
+        margin: 2px 0 0 0;
+        font-size: 12px;
+        opacity: 0.9;
+      }
+
+      .ai-chatbot-status {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #10b981;
+        margin-left: auto;
+      }
+
+      .ai-chatbot-messages {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+        background: #f8fafc;
+      }
+
+      .message {
+        margin-bottom: 15px;
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .message.user {
+        flex-direction: row-reverse;
+      }
+
+      .message-avatar {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+
+      .message-content {
+        max-width: 80%;
+        padding: 12px 16px;
+        border-radius: 18px;
+        font-size: 14px;
+        line-height: 1.4;
+      }
+
+      .message.bot .message-content {
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-bottom-left-radius: 4px;
+      }
+
+      .message.user .message-content {
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        color: white;
+        border-bottom-right-radius: 4px;
+      }
+
+      .ai-chatbot-input {
+        padding: 20px;
+        border-top: 1px solid #e2e8f0;
+        background: white;
+      }
+
+      .ai-chatbot-input-form {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .ai-chatbot-input-field {
+        flex: 1;
+        padding: 12px 16px;
+        border: 1px solid #e2e8f0;
+        border-radius: 25px;
+        font-size: 14px;
+        outline: none;
+        transition: border-color 0.3s ease;
+      }
+
+      .ai-chatbot-input-field:focus {
+        border-color: #3b82f6;
+      }
+
+      .ai-chatbot-send-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        border: none;
+        color: white;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+      }
+
+      .ai-chatbot-send-btn:hover {
+        transform: scale(1.1);
+      }
+
+      .ai-chatbot-typing {
+        display: none;
+        padding: 12px 16px;
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+        border-bottom-left-radius: 4px;
+        max-width: 80%;
+      }
+
+      .ai-chatbot-typing.active {
+        display: block;
+      }
+
+      .typing-dots {
+        display: flex;
+        gap: 4px;
+      }
+
+      .typing-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #94a3b8;
+        animation: typing 1.4s infinite ease-in-out;
+      }
+
+      .typing-dot:nth-child(1) {
+        animation-delay: -0.32s;
+      }
+      .typing-dot:nth-child(2) {
+        animation-delay: -0.16s;
+      }
+
+      @keyframes typing {
+        0%,
+        80%,
+        100% {
+          transform: scale(0.8);
+          opacity: 0.5;
+        }
+        40% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+
+      /* Responsive Chatbot */
+      @media (max-width: 768px) {
+        .ai-chatbot-container {
+          bottom: 20px;
+          right: 20px;
+        }
+
+        .ai-chatbot-toggle {
+          width: 60px;
+          height: 60px;
+        }
+
+        .ai-chatbot-window {
+          width: 300px;
+          height: 450px;
+          right: -10px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .ai-chatbot-container {
+          bottom: 15px;
+          right: 15px;
+        }
+
+        .ai-chatbot-toggle {
+          width: 55px;
+          height: 55px;
+        }
+
+        .ai-chatbot-window {
+          width: 280px;
+          height: 400px;
+          right: -20px;
+        }
+      }
+
+
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <div class="container mx-auto px-4 py-4">
+        <div class="flex justify-between items-center">
+          <div class="logo-container">
+            <img src="navvi.png" alt="Navvicorp Logo" class="h-10 w-10" />
+            <div class="text-2xl font-bold text-gray-900">Navvicorp</div>
+          </div>
+          <nav class="hidden md:flex space-x-8">
+            <a
+              href="index.html"
+              class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
+            >
+              Home
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+            </a>
+            <a href="service.html" class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
+              >Services
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+            </a>
+            <a href="about.html" class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
+              >About
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+            </a>
+            <a href="contact.html" class="text-blue-600 font-medium relative">
+              Contact
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-100 transition-transform duration-300"></span>
+            </a>
+          </nav>
+          <button class="md:hidden text-gray-600">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    
+    <!-- Contact Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Fill out the form below and we'll get back to you shortly. Our
+            experts are ready to assist you with strategic consulting, digital
+            transformation, and process improvement solutions.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="firstName" class="required">Your First Name</label>
+                <input
+                  type="text"
+                  id="firstName"
+                  class="form-control"
+                  placeholder="Enter your first name here"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="required">Your Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control"
+                  placeholder="Enter your email address here"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="required"
+                  >Your Message or Inquiry</label
+                >
+                <textarea
+                  id="message"
+                  class="form-control"
+                  placeholder="Type your message here"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="submit-btn">
+                Submit Your Inquiry Now <i class="fas fa-arrow-right"></i>
+              </button>
+            </form>
+          </div>
+
+          <div class="contact-info">
+            <div class="info-item">
+              <div class="info-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="info-content">
+                <h3>Our Location</h3>
+                <p>123 Business Ave, City, State 12345</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="info-content">
+                <h3>Phone Number</h3>
+                <p>+1 (234) 567-8900</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="info-content">
+                <h3>Email Address</h3>
+                <p>info@navvicorp.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="info-content">
+                <h3>Working Hours</h3>
+                <p>Monday - Friday: 9AM - 5PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container mx-auto px-4 text-center relative z-10">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Transform Your Business?</h2>
+        <p class="text-xl mb-8 max-w-2xl mx-auto">
+          Contact us today to discuss how our services can help drive your business forward.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="contact.html" class="bg-white text-blue-600 hover:bg-gray-100 font-semibold py-3 px-8 rounded-lg transition duration-300 shadow-lg">
+            Get in Touch
+          </a>
+          <a href="service.html" class="bg-transparent border-2 border-white hover:bg-blue-700 font-semibold py-3 px-8 rounded-lg transition duration-300">
+            Our Services
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container mx-auto px-4">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Navvicorp</h3>
+                    <p>Transforming businesses through strategic digital solutions and expert consulting services.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <a href="service.html">Strategic Consulting</a>
+                    <a href="service.html">Digital Transformation</a>
+                    <a href="service.html">Process Improvement</a>
+                    <a href="service.html">Business Analysis</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="#">Our Team</a>
+                    <a href="#">Case Studies</a>
+                    <a href="#">Careers</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Business Ave, City</p>
+                    <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                    <p><i class="fas fa-envelope"></i> info@navvicorp.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Navvicorp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu (hidden by default) -->
+    <div
+      id="mobileMenu"
+      class="fixed inset-0 bg-white z-50 hidden flex-col items-center justify-center space-y-8"
+    >
+      <button id="closeMenu" class="absolute top-6 right-6 text-gray-600">
+        <i class="fas fa-times text-2xl"></i>
+      </button>
+      <a href="index.html" class="text-gray-600 text-xl font-medium">Home</a>
+      <a href="service.html" class="text-gray-600 text-xl font-medium">Services</a>
+      <a href="about.html" class="text-gray-600 text-xl font-medium">About</a>
+      <a href="contact.html" class="text-blue-600 text-xl font-medium"
+        >Contact</a
+      >
+    </div>
+
+    <script>
+      // Mobile menu functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuButton = document.querySelector("button.md\\:hidden");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const closeMenu = document.getElementById("closeMenu");
+
+        menuButton.addEventListener("click", function () {
+          mobileMenu.classList.remove("hidden");
+          mobileMenu.classList.add("flex");
+        });
+
+        closeMenu.addEventListener("click", function () {
+          mobileMenu.classList.add("hidden");
+          mobileMenu.classList.remove("flex");
+        });
+
+        // Contact form validation
+        document
+          .getElementById("contactForm")
+          .addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            // Get form values
+            const firstName = document.getElementById("firstName").value;
+            const email = document.getElementById("email").value;
+            const message = document.getElementById("message").value;
+
+            // Simple validation
+            if (!firstName || !email || !message) {
+              alert("Please fill in all required fields.");
+              return;
+            }
+
+            // Email validation
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+              alert("Please enter a valid email address.");
+              return;
+            }
+
+            // In a real application, you would send the form data to a server here
+            // For this example, we'll just show a success message
+            alert(
+              `Thank you, ${firstName}! Your message has been sent successfully. We'll get back to you soon.`
+            );
+
+            // Reset the form
+            document.getElementById("contactForm").reset();
+          });
+      });
+
+      class AIChatbot {
+        constructor() {
+          this.container = document.getElementById("aiChatbotContainer");
+          this.toggle = document.getElementById("aiChatbotToggle");
+          this.window = document.getElementById("aiChatbotWindow");
+          this.messages = document.getElementById("aiChatbotMessages");
+          this.typing = document.getElementById("aiChatbotTyping");
+          this.form = document.getElementById("aiChatbotForm");
+          this.input = document.getElementById("aiChatbotInput");
+
+          this.isOpen = false;
+          this.conversationHistory = [];
+
+          // Gemini API configuration (obfuscated)
+          this.apiConfig = this.getApiConfig();
+
+          this.init();
+        }
+
+        getApiConfig() {
+          return {
+            key: "AIzaSyD1ox-P5ogxvc21YKNb-NJg4e8Pg40Ub4Q",
+            url: "https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent",
+          };
+        }
+
+        init() {
+          // Toggle chatbot window
+          this.toggle.addEventListener("click", () => {
+            this.toggleWindow();
+          });
+
+          // Handle form submission
+          this.form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            this.handleUserInput();
+          });
+
+          // Close chatbot when clicking outside
+          document.addEventListener("click", (e) => {
+            if (this.isOpen && !this.container.contains(e.target)) {
+              this.closeWindow();
+            }
+          });
+
+          // Initial welcome message
+          this.addWelcomeMessage();
+        }
+
+        toggleWindow() {
+          if (this.isOpen) {
+            this.closeWindow();
+          } else {
+            this.openWindow();
+          }
+        }
+
+        openWindow() {
+          this.window.classList.add("active");
+          this.isOpen = true;
+          this.input.focus();
+        }
+
+        closeWindow() {
+          this.window.classList.remove("active");
+          this.isOpen = false;
+        }
+
+        async handleUserInput() {
+          const userMessage = this.input.value.trim();
+          if (!userMessage) return;
+
+          // Add user message to chat
+          this.addMessage(userMessage, "user");
+          this.input.value = "";
+
+          // Show typing indicator
+          this.showTyping();
+
+          try {
+            // Get AI response from Gemini API
+            const aiResponse = await this.callGeminiAPI(userMessage);
+            this.hideTyping();
+            this.addMessage(aiResponse, "bot");
+          } catch (error) {
+            this.hideTyping();
+            console.error("Chatbot Error:", error);
+
+            // Use fallback response
+            const fallbackResponse = this.getFallbackResponse(userMessage);
+            this.addMessage(fallbackResponse, "bot");
+          }
+        }
+
+        addMessage(content, sender) {
+          const messageDiv = document.createElement("div");
+          messageDiv.className = `message ${sender}`;
+
+          const avatar = document.createElement("img");
+          avatar.className = "message-avatar";
+          avatar.src =
+            sender === "user"
+              ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTYiIGZpbGw9IiMzYjgzZjYiLz4KPHBhdGggZD0iTTE2IDE4QzE4LjIwOTEgMTggMjAgMTYuMjA5MSAyMCAxNEMyMCAxMS43OTA5IDE4LjIwOTEgMTAgMTYgMTBDMTMuNzkwOSAxMCAxMiAxMS43OTA5IDEyIDE0QzEyIDE2LjIwOTEgMTMuNzkwOSAxOCAxNiAxOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xNiAyMkMxMS41ODIyIDIyIDggMjAuODc1MiA4IDE5VjIxSDE2SDI0VjE5QzI0IDIwLjg3NTIgMjAuNDE3OCAyMiAxNiAyMloiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo="
+              : "deer.jpg";
+          avatar.alt = sender === "user" ? "You" : "AI Assistant";
+
+          const messageContent = document.createElement("div");
+          messageContent.className = "message-content";
+          messageContent.textContent = content;
+
+          messageDiv.appendChild(avatar);
+          messageDiv.appendChild(messageContent);
+
+          this.messages.appendChild(messageDiv);
+          this.scrollToBottom();
+
+          // Add to conversation history
+          this.conversationHistory.push({
+            sender: sender,
+            content: content,
+            timestamp: new Date().toISOString(),
+          });
+        }
+
+        showTyping() {
+          this.typing.classList.add("active");
+          this.scrollToBottom();
+        }
+
+        hideTyping() {
+          this.typing.classList.remove("active");
+        }
+
+        scrollToBottom() {
+          setTimeout(() => {
+            this.messages.scrollTop = this.messages.scrollHeight;
+          }, 100);
+        }
+
+        addWelcomeMessage() {
+          // Welcome message is already in HTML
+          this.conversationHistory.push({
+            sender: "bot",
+            content:
+              "Hello! I'm Navvi, your AI business consultant. How can I help you with strategic consulting, digital transformation, or process improvement today?",
+            timestamp: new Date().toISOString(),
+          });
+        }
+
+        // Replace the entire callGeminiAPI method with this updated version:
+
+        async callGeminiAPI(userMessage) {
+          try {
+            const prompt = `You are Navvi, an AI business consultant for Navvicorp, a company specializing in strategic consulting, digital transformation, and process improvement. 
+    
+    Context about Navvicorp:
+    - We help businesses transform through strategic consulting
+    - We specialize in digital transformation and process improvement
+    - We have 15+ years of experience and 150+ completed projects
+    - Our services include: Strategic Consulting, Digital Transformation, Process Improvement, Growth Strategy, and Vision Planning
+    - We've helped clients achieve 40% productivity increases, 35% customer satisfaction improvements, and 28% cost reductions
+    
+    Current user question: ${userMessage}
+    
+    Please provide a helpful, professional response that showcases our expertise while being conversational and engaging. Keep responses under 150 words.`;
+
+            const requestBody = {
+              contents: [
+                {
+                  parts: [
+                    {
+                      text: prompt,
+                    },
+                  ],
+                },
+              ],
+              generationConfig: {
+                temperature: 0.7,
+                topK: 40,
+                topP: 0.95,
+                maxOutputTokens: 500,
+              },
+            };
+
+            console.log("Making API call to Gemini...");
+
+            const response = await fetch(
+              `${this.apiConfig.url}?key=${this.apiConfig.key}`,
+              {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/json",
+                },
+                body: JSON.stringify(requestBody),
+              }
+            );
+
+            console.log("Response status:", response.status);
+
+            if (!response.ok) {
+              const errorText = await response.text();
+              console.error("API Error:", response.status, errorText);
+
+              // Provide helpful error message based on status code
+              if (response.status === 400) {
+                throw new Error(
+                  "Invalid request - please check API configuration"
+                );
+              } else if (response.status === 403) {
+                throw new Error(
+                  "API key is invalid or has insufficient permissions"
+                );
+              } else if (response.status === 429) {
+                throw new Error("API quota exceeded - please try again later");
+              } else {
+                throw new Error(`API request failed: ${response.status}`);
+              }
+            }
+
+            const data = await response.json();
+            console.log("API Response:", data);
+
+            if (
+              data.candidates &&
+              data.candidates[0] &&
+              data.candidates[0].content
+            ) {
+              return data.candidates[0].content.parts[0].text;
+            } else if (data.error) {
+              throw new Error(data.error.message || "API returned an error");
+            } else {
+              throw new Error("Invalid response format from API");
+            }
+          } catch (error) {
+            console.error("Gemini API Call Failed:", error);
+
+            // Fallback to predefined responses if API fails
+            return this.getFallbackResponse(userMessage);
+          }
+        }
+
+        // Add this fallback method to provide responses when API fails
+        getFallbackResponse(userMessage) {
+          const lowerMessage = userMessage.toLowerCase();
+
+          // Business transformation responses
+          if (
+            lowerMessage.includes("transform") ||
+            lowerMessage.includes("change") ||
+            lowerMessage.includes("improve")
+          ) {
+            return "Business transformation requires a strategic approach. We help companies navigate digital changes while maintaining operational excellence through our proven methodologies.";
+          }
+
+          // Digital transformation responses
+          if (
+            lowerMessage.includes("digital") ||
+            lowerMessage.includes("technology") ||
+            lowerMessage.includes("tech")
+          ) {
+            return "Digital transformation is our specialty! We help businesses leverage technology to improve efficiency and customer experience. Our approach includes cloud migration, automation, and data analytics implementation.";
+          }
+
+          // Consulting responses
+          if (
+            lowerMessage.includes("consult") ||
+            lowerMessage.includes("advice") ||
+            lowerMessage.includes("help")
+          ) {
+            return "Our consulting services provide expert guidance tailored to your specific business challenges. With 15 years of experience, we deliver practical strategies that drive real results in operations, technology, and growth.";
+          }
+
+          // Process improvement responses
+          if (
+            lowerMessage.includes("process") ||
+            lowerMessage.includes("efficiency") ||
+            lowerMessage.includes("workflow")
+          ) {
+            return "Process improvement can significantly boost operational efficiency. We analyze and optimize workflows using data-driven approaches, helping clients reduce costs by 28% while improving quality.";
+          }
+
+          // Greeting responses
+          if (
+            lowerMessage.includes("hi") ||
+            lowerMessage.includes("hello") ||
+            lowerMessage.includes("hey")
+          ) {
+            return "Hello! I'm Navvi, your AI business consultant. I can help you with strategic consulting, digital transformation, and process improvement. What would you like to know about our services?";
+          }
+
+          // Default responses
+          const defaultResponses = [
+            "I'd be happy to help with that! Could you tell me more about your specific business needs?",
+            "That's an interesting question. Our expertise covers strategic consulting, digital transformation, and process improvement across various industries.",
+            "We specialize in helping businesses navigate complex challenges. What specific area are you most interested in learning about?",
+            "Based on your question, I recommend exploring our consulting services. We provide tailored solutions for business transformation and growth.",
+          ];
+
+          return defaultResponses[
+            Math.floor(Math.random() * defaultResponses.length)
+          ];
+        }
+      }
+
+      // Initialize the chatbot when the page loads
+      document.addEventListener("DOMContentLoaded", () => {
+        new AIChatbot();
+      });
+    </script>
+    <!-- AI Chatbot UI -->
+    <div class="ai-chatbot-container" id="aiChatbotContainer">
+      <div class="ai-chatbot-toggle" id="aiChatbotToggle">
+        <img src="deer.jpg" alt="AI Assistant" />
+      </div>
+
+      <div class="ai-chatbot-window" id="aiChatbotWindow">
+        <div class="ai-chatbot-header">
+          <img src="deer.jpg" alt="AI" />
+          <div class="ai-chatbot-header-info">
+            <h3>Navvi AI Assistant</h3>
+            <p>Business Consultant</p>
+          </div>
+          <div class="ai-chatbot-status"></div>
+        </div>
+
+        <div class="ai-chatbot-messages" id="aiChatbotMessages">
+          <div class="message bot">
+            <img src="deer.jpg" class="message-avatar" />
+            <div class="message-content">
+              Hello! I'm Navvi, your AI business consultant. How can I help you
+              today?
+            </div>
+          </div>
+        </div>
+
+        <div class="ai-chatbot-typing" id="aiChatbotTyping">
+          <div class="typing-dots">
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+          </div>
+        </div>
+
+        <div class="ai-chatbot-input">
+          <form id="aiChatbotForm" class="ai-chatbot-input-form">
+            <input
+              id="aiChatbotInput"
+              type="text"
+              placeholder="Type your message..."
+              class="ai-chatbot-input-field"
+            />
+            <button class="ai-chatbot-send-btn">
+              <i class="fa fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
