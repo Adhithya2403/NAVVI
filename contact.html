@@ -114,9 +114,9 @@
         transition: all 0.3s ease;
         position: relative;
       }
-      
+
       .contact-form::before {
-        content: '';
+        content: "";
         position: absolute;
         top: 0;
         left: 0;
@@ -210,7 +210,7 @@
         margin-bottom: 30px;
         transition: all 0.3s ease;
       }
-      
+
       .info-item:hover {
         transform: translateX(5px);
       }
@@ -229,7 +229,7 @@
         backdrop-filter: blur(10px);
         transition: all 0.3s ease;
       }
-      
+
       .info-item:hover .info-icon {
         background: rgba(255, 255, 255, 0.3);
         transform: scale(1.1);
@@ -253,9 +253,9 @@
         position: relative;
         overflow: hidden;
       }
-      
+
       .cta-section::before {
-        content: '';
+        content: "";
         position: absolute;
         top: -50%;
         right: -10%;
@@ -264,9 +264,9 @@
         background: rgba(255, 255, 255, 0.1);
         border-radius: 50%;
       }
-      
+
       .cta-section::after {
-        content: '';
+        content: "";
         position: absolute;
         bottom: -30%;
         left: -10%;
@@ -278,123 +278,125 @@
 
       /* Enhanced Footer */
       .footer {
-          background: #1A2E3B;
-          color: white;
-          padding: 60px 0 30px;
+        background: #1a2e3b;
+        color: white;
+        padding: 60px 0 30px;
       }
-      
+
       .footer-content {
-          display: grid;
-          grid-template-columns: repeat(4, 1fr);
-          gap: 30px;
-          margin-bottom: 40px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        margin-bottom: 40px;
       }
-      
+
       .footer-column h3 {
-          font-size: 18px;
-          margin-bottom: 20px;
-          color: #fff;
-          position: relative;
-          padding-bottom: 10px;
+        font-size: 18px;
+        margin-bottom: 20px;
+        color: #fff;
+        position: relative;
+        padding-bottom: 10px;
       }
-      
+
       .footer-column h3::after {
-          content: '';
-          position: absolute;
-          bottom: 0;
-          left: 0;
-          width: 40px;
-          height: 3px;
-          background: #3b82f6;
-          border-radius: 2px;
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 40px;
+        height: 3px;
+        background: #3b82f6;
+        border-radius: 2px;
       }
-      
-      .footer-column p, .footer-column a {
-          color: #b0b7c3;
-          margin-bottom: 10px;
-          display: block;
-          text-decoration: none;
-          transition: all 0.3s;
+
+      .footer-column p,
+      .footer-column a {
+        color: #b0b7c3;
+        margin-bottom: 10px;
+        display: block;
+        text-decoration: none;
+        transition: all 0.3s;
       }
-      
+
       .footer-column a:hover {
-          color: #fff;
-          transform: translateX(5px);
+        color: #fff;
+        transform: translateX(5px);
       }
-      
+
       .social-links {
-          display: flex;
-          gap: 15px;
-          margin-top: 15px;
+        display: flex;
+        gap: 15px;
+        margin-top: 15px;
       }
-      
+
       .social-links a {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          width: 40px;
-          height: 40px;
-          background: rgba(255,255,255,0.1);
-          border-radius: 50%;
-          transition: all 0.3s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+        transition: all 0.3s;
       }
-      
+
       .social-links a:hover {
-          background: #3A5068;
-          transform: translateY(-5px);
+        background: #3a5068;
+        transform: translateY(-5px);
       }
-      
+
       .footer-bottom {
-          text-align: center;
-          padding-top: 30px;
-          border-top: 1px solid rgba(255,255,255,0.1);
-          color: #b0b7c3;
-          font-size: 14px;
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: #b0b7c3;
+        font-size: 14px;
       }
-      
+
       /* Enhanced Responsive */
       @media (max-width: 992px) {
-          .contact-container {
-              grid-template-columns: 1fr;
-          }
-          
-          .footer-content {
-              grid-template-columns: repeat(2, 1fr);
-          }
+        .contact-container {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-content {
+          grid-template-columns: repeat(2, 1fr);
+        }
       }
-      
+
       @media (max-width: 768px) {
-          .nav {
-              flex-direction: column;
-              gap: 20px;
-          }
-          
-          .nav-links {
-              gap: 20px;
-          }
-          
-          .hero h1 {
-              font-size: 36px;
-          }
-          
-          .footer-content {
-              grid-template-columns: 1fr;
-          }
-          
-          .contact-form, .contact-info {
-            padding: 30px 20px;
-          }
-          
-          .info-item {
-            flex-direction: column;
-            text-align: center;
-          }
-          
-          .info-icon {
-            margin-right: 0;
-            margin-bottom: 15px;
-            align-self: center;
-          }
+        .nav {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .nav-links {
+          gap: 20px;
+        }
+
+        .hero h1 {
+          font-size: 36px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-form,
+        .contact-info {
+          padding: 30px 20px;
+        }
+
+        .info-item {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .info-icon {
+          margin-right: 0;
+          margin-bottom: 15px;
+          align-self: center;
+        }
       }
 
       /* AI Chatbot Styles */
@@ -690,19 +692,31 @@
               class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
             >
               Home
-              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+              <span
+                class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"
+              ></span>
             </a>
-            <a href="service.html" class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
+            <a
+              href="service.html"
+              class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
               >Services
-              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+              <span
+                class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"
+              ></span>
             </a>
-            <a href="about.html" class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
+            <a
+              href="about.html"
+              class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
               >About
-              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+              <span
+                class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"
+              ></span>
             </a>
             <a href="contact.html" class="text-blue-600 font-medium relative">
               Contact
-              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-100 transition-transform duration-300"></span>
+              <span
+                class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-100 transition-transform duration-300"
+              ></span>
             </a>
           </nav>
           <button class="md:hidden text-gray-600">
@@ -711,13 +725,19 @@
         </div>
       </div>
     </header>
-    
+
     <!-- Contact Section -->
     <section class="py-16 bg-white">
       <div class="container mx-auto px-4">
         <div class="text-center mb-16">
-          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 scroll-element fade-up">Get In Touch</h2>
-          <p class="text-xl text-gray-600 max-w-2xl mx-auto scroll-element fade-up delay-1">
+          <h2
+            class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 scroll-element fade-up"
+          >
+            Get In Touch
+          </h2>
+          <p
+            class="text-xl text-gray-600 max-w-2xl mx-auto scroll-element fade-up delay-1"
+          >
             Fill out the form below and we'll get back to you shortly. Our
             experts are ready to assist you with strategic consulting, digital
             transformation, and process improvement solutions.
@@ -816,15 +836,24 @@
     <section class="cta-section">
       <div class="container mx-auto px-4 text-center relative z-10">
         <div class="scroll-element fade-up">
-          <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Transform Your Business?</h2>
+          <h2 class="text-3xl md:text-4xl font-bold mb-6">
+            Ready to Transform Your Business?
+          </h2>
           <p class="text-xl mb-8 max-w-2xl mx-auto">
-            Contact us today to discuss how our services can help drive your business forward.
+            Contact us today to discuss how our services can help drive your
+            business forward.
           </p>
           <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <a href="contact.html" class="bg-white text-blue-600 hover:bg-gray-100 font-semibold py-3 px-8 rounded-lg transition duration-300 shadow-lg">
+            <a
+              href="contact.html"
+              class="bg-white text-blue-600 hover:bg-gray-100 font-semibold py-3 px-8 rounded-lg transition duration-300 shadow-lg"
+            >
               Get in Touch
             </a>
-            <a href="service.html" class="bg-transparent border-2 border-white hover:bg-blue-700 font-semibold py-3 px-8 rounded-lg transition duration-300">
+            <a
+              href="service.html"
+              class="bg-transparent border-2 border-white hover:bg-blue-700 font-semibold py-3 px-8 rounded-lg transition duration-300"
+            >
               Our Services
             </a>
           </div>
@@ -834,47 +863,50 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container mx-auto px-4">
-            <div class="footer-content">
-                <div class="footer-column scroll-element fade-up">
-                    <h3>Navvicorp</h3>
-                    <p>Transforming businesses through strategic digital solutions and expert consulting services.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                
-                <div class="footer-column scroll-element fade-up delay-1">
-                    <h3>Services</h3>
-                    <a href="service.html">Strategic Consulting</a>
-                    <a href="service.html">Digital Transformation</a>
-                    <a href="service.html">Process Improvement</a>
-                    <a href="service.html">Business Analysis</a>
-                </div>
-                
-                <div class="footer-column scroll-element fade-up delay-2">
-                    <h3>Company</h3>
-                    <a href="about.html">About Us</a>
-                    <a href="#">Our Team</a>
-                    <a href="#">Case Studies</a>
-                    <a href="#">Careers</a>
-                </div>
-                
-                <div class="footer-column scroll-element fade-up delay-3">
-                    <h3>Contact</h3>
-                    <p><i class="fas fa-map-marker-alt"></i> 123 Business Ave, City</p>
-                    <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
-                    <p><i class="fas fa-envelope"></i> info@navvicorp.com</p>
-                </div>
+      <div class="container mx-auto px-4">
+        <div class="footer-content">
+          <div class="footer-column scroll-element fade-up">
+            <h3>Navvicorp</h3>
+            <p>
+              Transforming businesses through strategic digital solutions and
+              expert consulting services.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
             </div>
-            
-            <div class="footer-bottom scroll-element fade-up">
-                <p>&copy; 2025 Navvicorp. All rights reserved.</p>
-            </div>
+          </div>
+
+          <div class="footer-column scroll-element fade-up delay-1">
+            <h3>Services</h3>
+            <a href="service.html">Strategic Consulting</a>
+            <a href="service.html">Digital Transformation</a>
+            <a href="service.html">Process Improvement</a>
+            <a href="service.html">Business Analysis</a>
+          </div>
+
+          <div class="footer-column scroll-element fade-up delay-2">
+            <h3>Company</h3>
+            <a href="about.html">About Us</a>
+            <a href="#">Our Team</a>
+            <a href="#">Case Studies</a>
+            <a href="#">Careers</a>
+          </div>
+
+          <div class="footer-column scroll-element fade-up delay-3">
+            <h3>Contact</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 123 Business Ave, City</p>
+            <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+            <p><i class="fas fa-envelope"></i> info@navvicorp.com</p>
+          </div>
         </div>
+
+        <div class="footer-bottom scroll-element fade-up">
+          <p>&copy; 2025 Navvicorp. All rights reserved.</p>
+        </div>
+      </div>
     </footer>
 
     <!-- Mobile Menu (hidden by default) -->
@@ -886,7 +918,9 @@
         <i class="fas fa-times text-2xl"></i>
       </button>
       <a href="index.html" class="text-gray-600 text-xl font-medium">Home</a>
-      <a href="service.html" class="text-gray-600 text-xl font-medium">Services</a>
+      <a href="service.html" class="text-gray-600 text-xl font-medium"
+        >Services</a
+      >
       <a href="about.html" class="text-gray-600 text-xl font-medium">About</a>
       <a href="contact.html" class="text-blue-600 text-xl font-medium"
         >Contact</a
@@ -946,34 +980,36 @@
       });
 
       // Scroll animation functionality
-      document.addEventListener('DOMContentLoaded', function() {
+      document.addEventListener("DOMContentLoaded", function () {
         // Get all elements with scroll animation
-        const scrollElements = document.querySelectorAll('.scroll-element');
-        
+        const scrollElements = document.querySelectorAll(".scroll-element");
+
         // Function to check if element is in viewport
         const elementInView = (el, dividend = 1) => {
           const elementTop = el.getBoundingClientRect().top;
           return (
-            elementTop <= (window.innerHeight || document.documentElement.clientHeight) / dividend
+            elementTop <=
+            (window.innerHeight || document.documentElement.clientHeight) /
+              dividend
           );
         };
-        
+
         // Function to handle scroll animation
         const handleScrollAnimation = () => {
           scrollElements.forEach((el) => {
             if (elementInView(el, 1.2)) {
-              el.classList.add('visible');
+              el.classList.add("visible");
             }
           });
         };
-        
+
         // Initialize on page load
-        window.addEventListener('load', () => {
+        window.addEventListener("load", () => {
           handleScrollAnimation();
         });
-        
+
         // Add scroll event listener
-        window.addEventListener('scroll', () => {
+        window.addEventListener("scroll", () => {
           handleScrollAnimation();
         });
       });
@@ -991,17 +1027,7 @@
           this.isOpen = false;
           this.conversationHistory = [];
 
-          // Gemini API configuration (obfuscated)
-          this.apiConfig = this.getApiConfig();
-
           this.init();
-        }
-
-        getApiConfig() {
-          return {
-            key: "AIzaSyD1ox-P5ogxvc21YKNb-NJg4e8Pg40Ub4Q",
-            url: "https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent",
-          };
         }
 
         init() {
@@ -1058,7 +1084,7 @@
           this.showTyping();
 
           try {
-            // Get AI response from Gemini API
+            // Get AI response from Netlify function
             const aiResponse = await this.callGeminiAPI(userMessage);
             this.hideTyping();
             this.addMessage(aiResponse, "bot");
@@ -1069,6 +1095,37 @@
             // Use fallback response
             const fallbackResponse = this.getFallbackResponse(userMessage);
             this.addMessage(fallbackResponse, "bot");
+          }
+        }
+
+        async callGeminiAPI(userMessage) {
+          try {
+            // ✅ Call Netlify function - API key is hidden
+            const response = await fetch("/.netlify/functions/chat", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({
+                message: userMessage,
+              }),
+            });
+
+            if (!response.ok) {
+              throw new Error("Network response was not ok");
+            }
+
+            const data = await response.json();
+
+            if (data.success) {
+              return data.response;
+            } else {
+              // If function returns success: false, use fallback
+              return this.getFallbackResponse(userMessage);
+            }
+          } catch (error) {
+            console.error("Chat API Error:", error);
+            return this.getFallbackResponse(userMessage);
           }
         }
 
@@ -1127,99 +1184,6 @@
           });
         }
 
-        // Replace the entire callGeminiAPI method with this updated version:
-
-        async callGeminiAPI(userMessage) {
-          try {
-            const prompt = `You are Navvi, an AI business consultant for Navvicorp, a company specializing in strategic consulting, digital transformation, and process improvement. 
-    
-    Context about Navvicorp:
-    - We help businesses transform through strategic consulting
-    - We specialize in digital transformation and process improvement
-    - We have 15+ years of experience and 150+ completed projects
-    - Our services include: Strategic Consulting, Digital Transformation, Process Improvement, Growth Strategy, and Vision Planning
-    - We've helped clients achieve 40% productivity increases, 35% customer satisfaction improvements, and 28% cost reductions
-    
-    Current user question: ${userMessage}
-    
-    Please provide a helpful, professional response that showcases our expertise while being conversational and engaging. Keep responses under 150 words.`;
-
-            const requestBody = {
-              contents: [
-                {
-                  parts: [
-                    {
-                      text: prompt,
-                    },
-                  ],
-                },
-              ],
-              generationConfig: {
-                temperature: 0.7,
-                topK: 40,
-                topP: 0.95,
-                maxOutputTokens: 500,
-              },
-            };
-
-            console.log("Making API call to Gemini...");
-
-            const response = await fetch(
-              `${this.apiConfig.url}?key=${this.apiConfig.key}`,
-              {
-                method: "POST",
-                headers: {
-                  "Content-Type": "application/json",
-                },
-                body: JSON.stringify(requestBody),
-              }
-            );
-
-            console.log("Response status:", response.status);
-
-            if (!response.ok) {
-              const errorText = await response.text();
-              console.error("API Error:", response.status, errorText);
-
-              // Provide helpful error message based on status code
-              if (response.status === 400) {
-                throw new Error(
-                  "Invalid request - please check API configuration"
-                );
-              } else if (response.status === 403) {
-                throw new Error(
-                  "API key is invalid or has insufficient permissions"
-                );
-              } else if (response.status === 429) {
-                throw new Error("API quota exceeded - please try again later");
-              } else {
-                throw new Error(`API request failed: ${response.status}`);
-              }
-            }
-
-            const data = await response.json();
-            console.log("API Response:", data);
-
-            if (
-              data.candidates &&
-              data.candidates[0] &&
-              data.candidates[0].content
-            ) {
-              return data.candidates[0].content.parts[0].text;
-            } else if (data.error) {
-              throw new Error(data.error.message || "API returned an error");
-            } else {
-              throw new Error("Invalid response format from API");
-            }
-          } catch (error) {
-            console.error("Gemini API Call Failed:", error);
-
-            // Fallback to predefined responses if API fails
-            return this.getFallbackResponse(userMessage);
-          }
-        }
-
-        // Add this fallback method to provide responses when API fails
         getFallbackResponse(userMessage) {
           const lowerMessage = userMessage.toLowerCase();
 
