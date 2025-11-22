@@ -1101,7 +1101,7 @@
         async callGeminiAPI(userMessage) {
           try {
             // ✅ Call Netlify function - API key is hidden
-            const response = await fetch("/.netlify/functions/chat", {
+            const response = await fetch("./netlify/functions/chat.js", {
               method: "POST",
               headers: {
                 "Content-Type": "application/json",

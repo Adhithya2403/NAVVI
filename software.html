@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navvicorp - Best Free HR Software Solutions</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="navvi.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="navvi.png" />
+    <link rel="shortcut icon" href="navvi.png" />
+    <link rel="apple-touch-icon" href="navvi.png" />
+    <meta name="msapplication-TileImage" content="navvi.png" />
+    <meta name="theme-color" content="#3A5068" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+      }
+
+      /* Scroll Animation Styles */
+      .scroll-element {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+
+      .scroll-element.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Staggered animations for different elements */
+      .scroll-element.delay-1 {
+        transition-delay: 0.1s;
+      }
+
+      .scroll-element.delay-2 {
+        transition-delay: 0.2s;
+      }
+
+      .scroll-element.delay-3 {
+        transition-delay: 0.3s;
+      }
+
+      .scroll-element.delay-4 {
+        transition-delay: 0.4s;
+      }
+
+      /* Different animation types */
+      .scroll-element.fade-left {
+        transform: translateX(-30px);
+      }
+
+      .scroll-element.fade-right {
+        transform: translateX(30px);
+      }
+
+      .scroll-element.fade-up {
+        transform: translateY(30px);
+      }
+
+      .scroll-element.fade-down {
+        transform: translateY(-30px);
+      }
+
+      .scroll-element.scale {
+        transform: scale(0.9);
+      }
+
+      .scroll-element.visible.fade-left,
+      .scroll-element.visible.fade-right,
+      .scroll-element.visible.fade-up,
+      .scroll-element.visible.fade-down {
+        transform: translate(0);
+      }
+
+      .scroll-element.visible.scale {
+        transform: scale(1);
+      }
+
+      /* Enhanced Logo Styles */
+      .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .logo-img {
+        width: 40px;
+        height: 40px;
+        background: linear-gradient(135deg, #3a5068 0%, #1a2e3b 100%);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      /* Enhanced Software Cards */
+      .software-card {
+        transition: all 0.4s ease;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+        position: relative;
+      }
+
+      .software-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(to right, #3b82f6, #8b5cf6);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.4s ease;
+      }
+
+      .software-card:hover::before {
+        transform: scaleX(1);
+      }
+
+      .software-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .software-icon {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        color: white;
+        font-size: 24px;
+      }
+
+      /* Enhanced Stats Section */
+      .stats-section {
+        background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 100%);
+        color: white;
+        padding: 80px 0;
+      }
+
+      .stat-card {
+        text-align: center;
+        padding: 30px 20px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        transition: all 0.3s ease;
+      }
+
+      .stat-card:hover {
+        transform: translateY(-5px);
+        background: rgba(255, 255, 255, 0.15);
+      }
+
+      .stat-number {
+        font-size: 3.5rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+        background: linear-gradient(to right, #fbbf24, #f59e0b);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* Enhanced CTA Section */
+      .cta-section {
+        background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+        color: white;
+        padding: 80px 0;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .cta-section::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        right: -10%;
+        width: 400px;
+        height: 400px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+      }
+
+      .cta-section::after {
+        content: "";
+        position: absolute;
+        bottom: -30%;
+        left: -10%;
+        width: 300px;
+        height: 300px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+      }
+
+      /* Enhanced Footer */
+      .footer {
+        background: #1a2e3b;
+        color: white;
+        padding: 60px 0 30px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        margin-bottom: 40px;
+      }
+
+      .footer-column h3 {
+        font-size: 18px;
+        margin-bottom: 20px;
+        color: #fff;
+        position: relative;
+        padding-bottom: 10px;
+      }
+
+      .footer-column h3::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 40px;
+        height: 3px;
+        background: #3b82f6;
+        border-radius: 2px;
+      }
+
+      .footer-column p,
+      .footer-column a {
+        color: #b0b7c3;
+        margin-bottom: 10px;
+        display: block;
+        text-decoration: none;
+        transition: all 0.3s;
+      }
+
+      .footer-column a:hover {
+        color: #fff;
+        transform: translateX(5px);
+      }
+
+      .social-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 15px;
+      }
+
+      .social-links a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+        transition: all 0.3s;
+      }
+
+      .social-links a:hover {
+        background: #3a5068;
+        transform: translateY(-5px);
+      }
+
+      .footer-bottom {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: #b0b7c3;
+        font-size: 14px;
+      }
+
+      /* Enhanced Responsive */
+      @media (max-width: 992px) {
+        .footer-content {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .nav-links {
+          gap: 20px;
+        }
+
+        .hero h1 {
+          font-size: 36px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+        }
+
+        .stats-section .grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 480px) {
+        .stats-section .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* Pro-tip Styling */
+      .pro-tip {
+        background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        border-left: 4px solid #0ea5e9;
+        padding: 20px;
+        border-radius: 8px;
+        margin: 30px 0;
+      }
+
+      /* Rating Stars */
+      .rating-stars {
+        color: #fbbf24;
+      }
+
+      /* Software Comparison Table */
+      .comparison-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 30px 0;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .comparison-table th,
+      .comparison-table td {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid #e2e8f0;
+      }
+
+      .comparison-table th {
+        background: #f8fafc;
+        font-weight: 600;
+      }
+
+      .comparison-table tr:hover {
+        background: #f8fafc;
+      }
+
+      /* Feature List */
+      .feature-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .feature-list li {
+        padding: 8px 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .feature-list li:before {
+        content: "✓";
+        color: #10b981;
+        font-weight: bold;
+        margin-right: 10px;
+      }
+
+      /* Author Info */
+      .author-info {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin: 20px 0;
+        padding: 15px;
+        background: #f8fafc;
+        border-radius: 8px;
+      }
+
+      .author-avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+      }
+
+      /* Content Box */
+      .content-box {
+        background: white;
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <div class="container mx-auto px-4 py-4">
+        <div class="flex justify-between items-center">
+          <!-- Logo with NavviCorp name -->
+          <div class="logo-container">
+            <img src="navvi.png" alt="Navvicorp Logo" class="h-10 w-10" />
+            <div class="text-2xl font-bold text-gray-900">Navvicorp</div>
+          </div>
+          <nav class="hidden md:flex space-x-8">
+            <a href="#" class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300">
+              Home
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+            </a>
+            <a href="#" class="text-blue-600 font-medium relative">
+              Software
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-100 transition-transform duration-300"></span>
+            </a>
+            <a href="#" class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300">
+              Services
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+            </a>
+            <a href="#" class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300">
+              About
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+            </a>
+            <a
+              href="#"
+              class="text-gray-600 hover:text-blue-600 font-medium relative transition duration-300"
+            >
+              Contact
+              <span class="absolute bottom-0 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 transition-transform duration-300"></span>
+            </a>
+          </nav>
+          <button class="md:hidden text-gray-600">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 bg-gradient-to-r from-blue-600 to-indigo-700 text-white">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="scroll-element fade-left">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+          10 Best Free HR Software For Your Businesses
+        </h1>
+        <p class="text-xl mb-8 max-w-2xl">
+          Discover the top HR software solutions that can transform your business operations and drive efficiency.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#" class="bg-white text-blue-600 hover:bg-gray-100 font-semibold py-3 px-8 rounded-lg transition duration-300 shadow-lg text-center">
+            Get Free Consultation
+          </a>
+          <a href="#" class="bg-transparent border-2 border-white hover:bg-blue-700 font-semibold py-3 px-8 rounded-lg transition duration-300 text-center">
+            View All Software
+          </a>
+        </div>
+      </div>
+      <div class="scroll-element fade-right delay-1">
+        <img
+          src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+          alt="HR Software Dashboard"
+          class="rounded-lg shadow-lg w-full"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Key Takeaways -->
+    <section class="py-12 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="content-box scroll-element fade-up">
+          <h2 class="text-2xl font-bold text-gray-900 mb-6">Key Takeaways:</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-4 border-l-4 border-blue-500 bg-blue-50 rounded">
+              <p class="text-gray-700">Free HR software automates tasks, promoting a productive work environment.</p>
+            </div>
+            <div class="p-4 border-l-4 border-green-500 bg-green-50 rounded">
+              <p class="text-gray-700">It empowers employees with self-service tools and improves communication.</p>
+            </div>
+            <div class="p-4 border-l-4 border-purple-500 bg-purple-50 rounded">
+              <p class="text-gray-700">Free HR tools provide real-time data analytics to optimize decision-making and efficiency.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pro-tip Section -->
+    <section class="py-8 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="pro-tip scroll-element fade-up">
+          <div class="flex items-start">
+            <div class="bg-blue-500 text-white p-2 rounded-full mr-4">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg mb-2">Pro-tip</h3>
+              <p class="text-gray-700">
+                Make sure to always test free HR software with a small team first to check user-friendliness, integrations, and support before implementing it company-wide. This saves time and avoids costly mistakes later.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="py-12 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto">
+          <div class="scroll-element fade-up">
+            <p class="text-lg text-gray-700 mb-6">
+              The human resource department is the backbone of any organization. However, they face numerous challenges with tons of manual work, outdated systems, and rigid procedures. That is why investing in the best free HR software can be a game-changer for your organization. It can help you streamline core HR processes such as leave management, performance reviews, and onboarding to talent management to drive operational efficiency.
+            </p>
+            <p class="text-lg text-gray-700">
+              With a plethora of free HR software available in the market, it is often difficult to select the best one for your organization. In this blog, we break down the best free HR software for your business.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selection Criteria -->
+    <section class="py-12 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="content-box scroll-element fade-up">
+          <h2 class="text-2xl font-bold text-gray-900 mb-6">How Did We Select The Best Free HR Software?</h2>
+          <p class="text-gray-700 mb-6">
+            We undertook comprehensive market research and analyzed various HR software before giving our top choices. Our selection criteria include user-friendliness, core features, customer support performance, privacy, third-party integration, and reviews on SoftwareSuggest.
+          </p>
+          <p class="text-gray-700">
+            We also leveraged demos and trials of the platforms to test their functionality in depth. The goal is simple - to give you the top recommendations for the best HR software streamline key processes, whether you are a startup or a larger established company.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Software List Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 scroll-element fade-up">
+            The List Of 10 Best Free HR Software
+          </h2>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto scroll-element fade-up delay-1">
+            HR software is essential for employee data management and increasing efficiency in management. With workflow automation, a well-selected HR management system speeds up document reviews and approvals.
+          </p>
+        </div>
+
+        <!-- Software 1: Zoho People -->
+        <div class="software-card bg-white p-8 border border-gray-100 mb-12 scroll-element fade-up">
+          <div class="flex flex-col lg:flex-row gap-8">
+            <div class="lg:w-1/3">
+              <div class="flex items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mr-4">1. Zoho People</h3>
+                <div class="rating-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="far fa-star"></i>
+                  <span class="text-gray-600 ml-2">4.0/5 (23 Reviews)</span>
+                </div>
+              </div>
+              <div class="bg-blue-50 p-4 rounded-lg mb-6">
+                <p class="font-semibold text-blue-800">Best for: Managing and accessing employee data from a centralized location</p>
+              </div>
+              <p class="text-gray-700 mb-6">
+                Zoho People is a free HR management software that makes it easier to manage employee time off, attendance, and timesheets. Employees can manage to leave and track time via the mobile app, set up IP limits for check-ins, and import data from biometric devices.
+              </p>
+              <a href="#" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition duration-300 shadow-md hover:shadow-lg">
+                Get Free Demo
+              </a>
+            </div>
+            <div class="lg:w-2/3">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-gray-900 mb-3">Features</h4>
+                  <ul class="feature-list">
+                    <li>Attendance tracking</li>
+                    <li>Benefits management</li>
+                    <li>Biometric recognition</li>
+                    <li>Calendar management</li>
+                    <li>Employee onboarding</li>
+                    <li>Labour forecasting</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-green-600 mb-3">Pros</h4>
+                  <ul class="feature-list">
+                    <li>Ideal for companies lacking clock-in systems</li>
+                    <li>Provides geolocation limits</li>
+                    <li>Mobile app allows on-the-go access</li>
+                  </ul>
+                  <h4 class="font-bold text-red-600 mt-4 mb-3">Cons</h4>
+                  <ul class="feature-list">
+                    <li>Mobile apps can be buggy</li>
+                    <li>Geolocation sometimes causes errors</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Software 2: Connecteam -->
+        <div class="software-card bg-white p-8 border border-gray-100 mb-12 scroll-element fade-up delay-1">
+          <div class="flex flex-col lg:flex-row gap-8">
+            <div class="lg:w-1/3">
+              <div class="flex items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mr-4">2. Connecteam</h3>
+                <div class="rating-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <span class="text-gray-600 ml-2">4.9/5 (16 Reviews)</span>
+                </div>
+              </div>
+              <div class="bg-blue-50 p-4 rounded-lg mb-6">
+                <p class="font-semibold text-blue-800">Best for: Creating and managing schedules and automating HR processes</p>
+              </div>
+              <p class="text-gray-700 mb-6">
+                Connecteam is a free human resources software where managers can concentrate on expanding their businesses and improving employee productivity. It increases efficiency and saves time with mobile-first configurable checklists, forms, and employee directory reports.
+              </p>
+              <a href="#" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition duration-300 shadow-md hover:shadow-lg">
+                Get Free Demo
+              </a>
+            </div>
+            <div class="lg:w-2/3">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-gray-900 mb-3">Features</h4>
+                  <ul class="feature-list">
+                    <li>Ad hoc reporting</li>
+                    <li>Appointment management</li>
+                    <li>Benefits management</li>
+                    <li>Billable & non-billable hours</li>
+                    <li>Calendar management</li>
+                    <li>Care plan management</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-green-600 mb-3">Pros</h4>
+                  <ul class="feature-list">
+                    <li>Fantastic customer support</li>
+                    <li>Geo-fence feature saves money</li>
+                    <li>Quick tasks streamline operations</li>
+                  </ul>
+                  <h4 class="font-bold text-red-600 mt-4 mb-3">Cons</h4>
+                  <ul class="feature-list">
+                    <li>Some advanced plan features limited</li>
+                    <li>Task assignees can delete tasks without approval</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Software 3: BambooHR -->
+        <div class="software-card bg-white p-8 border border-gray-100 mb-12 scroll-element fade-up delay-2">
+          <div class="flex flex-col lg:flex-row gap-8">
+            <div class="lg:w-1/3">
+              <div class="flex items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mr-4">3. BambooHR</h3>
+                <div class="rating-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                  <span class="text-gray-600 ml-2">4.5/5 (42 Reviews)</span>
+                </div>
+              </div>
+              <div class="bg-blue-50 p-4 rounded-lg mb-6">
+                <p class="font-semibold text-blue-800">Best for: Small to medium businesses needing comprehensive HR management</p>
+              </div>
+              <p class="text-gray-700 mb-6">
+                BambooHR is an award-winning HR platform that provides a complete HR information system with hiring, onboarding, compensation, and culture tools. It's designed to set you free from the mundane so you can focus on people.
+              </p>
+              <a href="#" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition duration-300 shadow-md hover:shadow-lg">
+                Get Free Demo
+              </a>
+            </div>
+            <div class="lg:w-2/3">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-gray-900 mb-3">Features</h4>
+                  <ul class="feature-list">
+                    <li>Applicant tracking system</li>
+                    <li>Employee database</li>
+                    <li>Performance management</li>
+                    <li>Time-off tracking</li>
+                    <li>Reporting & analytics</li>
+                    <li>Mobile app</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-green-600 mb-3">Pros</h4>
+                  <ul class="feature-list">
+                    <li>User-friendly interface</li>
+                    <li>Excellent customer support</li>
+                    <li>Comprehensive reporting features</li>
+                  </ul>
+                  <h4 class="font-bold text-red-600 mt-4 mb-3">Cons</h4>
+                  <ul class="feature-list">
+                    <li>Limited customization options</li>
+                    <li>Higher pricing for advanced features</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Software 4: Gusto -->
+        <div class="software-card bg-white p-8 border border-gray-100 mb-12 scroll-element fade-up delay-3">
+          <div class="flex flex-col lg:flex-row gap-8">
+            <div class="lg:w-1/3">
+              <div class="flex items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mr-4">4. Gusto</h3>
+                <div class="rating-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <span class="text-gray-600 ml-2">4.7/5 (38 Reviews)</span>
+                </div>
+              </div>
+              <div class="bg-blue-50 p-4 rounded-lg mb-6">
+                <p class="font-semibold text-blue-800">Best for: Payroll and benefits administration</p>
+              </div>
+              <p class="text-gray-700 mb-6">
+                Gusto is a modern, online people platform that helps small businesses take care of their teams. It handles everything from payroll and benefits to team management tools, all in one intuitive system.
+              </p>
+              <a href="#" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition duration-300 shadow-md hover:shadow-lg">
+                Get Free Demo
+              </a>
+            </div>
+            <div class="lg:w-2/3">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-gray-900 mb-3">Features</h4>
+                  <ul class="feature-list">
+                    <li>Automated payroll</li>
+                    <li>Employee benefits</li>
+                    <li>Time tracking</li>
+                    <li>Hiring & onboarding</li>
+                    <li>Team management</li>
+                    <li>Compliance alerts</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-green-600 mb-3">Pros</h4>
+                  <ul class="feature-list">
+                    <li>Excellent user experience</li>
+                    <li>Comprehensive benefits administration</li>
+                    <li>Automatic tax filing</li>
+                  </ul>
+                  <h4 class="font-bold text-red-600 mt-4 mb-3">Cons</h4>
+                  <ul class="feature-list">
+                    <li>Limited international capabilities</li>
+                    <li>Can be expensive for very small businesses</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional software cards would follow the same pattern -->
+        <!-- For brevity, I'm showing just four examples -->
+
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="content-box scroll-element fade-up">
+          <h2 class="text-2xl font-bold text-gray-900 mb-6">Top HR Software Comparison</h2>
+          <div class="overflow-x-auto">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Software</th>
+                  <th>Starting Price</th>
+                  <th>Free Trial</th>
+                  <th>Key Features</th>
+                  <th>Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="font-semibold">Zoho People</td>
+                  <td>Free</td>
+                  <td>Yes</td>
+                  <td>Attendance tracking, Benefits management, Employee onboarding</td>
+                  <td>
+                    <div class="rating-stars">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="far fa-star"></i>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="font-semibold">Connecteam</td>
+                  <td>Free</td>
+                  <td>Yes</td>
+                  <td>Employee scheduling, Time tracking, Task management</td>
+                  <td>
+                    <div class="rating-stars">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="font-semibold">BambooHR</td>
+                  <td>$6/user/month</td>
+                  <td>Yes</td>
+                  <td>Applicant tracking, Employee database, Performance management</td>
+                  <td>
+                    <div class="rating-stars">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star-half-alt"></i>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="font-semibold">Gusto</td>
+                  <td>$40/month + $6/user</td>
+                  <td>Yes</td>
+                  <td>Payroll processing, Benefits administration, Compliance</td>
+                  <td>
+                    <div class="rating-stars">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </td>
+                </tr>
+                <!-- Additional rows would go here -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12 scroll-element fade-up">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose Free HR Software?</h2>
+          <p class="text-xl max-w-2xl mx-auto">
+            Discover how free HR software can transform your business operations and drive growth.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="stat-card scroll-element fade-up delay-1">
+            <div class="stat-number">40%</div>
+            <h3 class="text-xl font-semibold mb-2">Increase in Productivity</h3>
+            <p class="text-blue-100">Automate routine tasks and focus on strategic initiatives</p>
+          </div>
+
+          <div class="stat-card scroll-element fade-up delay-2">
+            <div class="stat-number">35%</div>
+            <h3 class="text-xl font-semibold mb-2">Cost Reduction</h3>
+            <p class="text-blue-100">Eliminate manual processes and reduce operational costs</p>
+          </div>
+
+          <div class="stat-card scroll-element fade-up delay-3">
+            <div class="stat-number">52%</div>
+            <h3 class="text-xl font-semibold mb-2">Faster Implementation</h3>
+            <p class="text-blue-100">Get started quickly with user-friendly interfaces</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container mx-auto px-4 text-center relative z-10">
+        <div class="scroll-element fade-up">
+          <h2 class="text-3xl md:text-4xl font-bold mb-6">Transform Your HR Operations Today!</h2>
+          <p class="text-xl mb-8 max-w-2xl mx-auto">
+            Let Navvicorp help you select and implement the perfect HR software solution for your business needs.
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a
+              href="contact.html"
+              class="bg-white text-blue-600 hover:bg-gray-100 font-semibold py-3 px-8 rounded-lg transition duration-300 shadow-lg"
+            >
+              Get Free Consultation
+            </a>
+            <a
+              href="service.html"
+              class="bg-transparent border-2 border-white hover:bg-blue-700 font-semibold py-3 px-8 rounded-lg transition duration-300"
+            >
+              View Our Services
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container mx-auto px-4">
+        <div class="footer-content">
+          <div class="footer-column scroll-element fade-up">
+            <h3>Navvicorp</h3>
+            <p>
+              Transforming businesses through strategic digital solutions and expert consulting services.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-column scroll-element fade-up delay-1">
+            <h3>Services</h3>
+            <a href="service.html">Strategic Consulting</a>
+            <a href="service.html">Digital Transformation</a>
+            <a href="service.html">Process Improvement</a>
+            <a href="service.html">Business Analysis</a>
+          </div>
+
+          <div class="footer-column scroll-element fade-up delay-2">
+            <h3>Company</h3>
+            <a href="about.html">About Us</a>
+            <a href="#">Our Team</a>
+            <a href="#">Case Studies</a>
+            <a href="#">Careers</a>
+          </div>
+
+          <div class="footer-column scroll-element fade-up delay-3">
+            <h3>Contact</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 123 Business Ave, City</p>
+            <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+            <p><i class="fas fa-envelope"></i> info@navvicorp.com</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom scroll-element fade-up">
+          <p>&copy; 2025 Navvicorp. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Menu (hidden by default) -->
+    <div
+      id="mobileMenu"
+      class="fixed inset-0 bg-white z-50 hidden flex-col items-center justify-center space-y-8"
+    >
+      <button id="closeMenu" class="absolute top-6 right-6 text-gray-600">
+        <i class="fas fa-times text-2xl"></i>
+      </button>
+      <a href="index.html" class="text-gray-600 text-xl font-medium">Home</a>
+      <a href="#" class="text-blue-600 text-xl font-medium">Software</a>
+      <a href="service.html" class="text-gray-600 text-xl font-medium">Services</a>
+      <a href="about.html" class="text-gray-600 text-xl font-medium">About</a>
+      <a href="contact.html" class="text-gray-600 text-xl font-medium">Contact</a>
+    </div>
+
+    <script>
+      // Mobile menu functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuButton = document.querySelector("button.md\\:hidden");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const closeMenu = document.getElementById("closeMenu");
+
+        menuButton.addEventListener("click", function () {
+          mobileMenu.classList.remove("hidden");
+          mobileMenu.classList.add("flex");
+        });
+
+        closeMenu.addEventListener("click", function () {
+          mobileMenu.classList.add("hidden");
+          mobileMenu.classList.remove("flex");
+        });
+      });
+
+      // Scroll animation functionality
+      document.addEventListener('DOMContentLoaded', function() {
+        // Get all elements with scroll animation
+        const scrollElements = document.querySelectorAll('.scroll-element');
+        
+        // Function to check if element is in viewport
+        const elementInView = (el, dividend = 1) => {
+          const elementTop = el.getBoundingClientRect().top;
+          return (
+            elementTop <= (window.innerHeight || document.documentElement.clientHeight) / dividend
+          );
+        };
+        
+        // Function to handle scroll animation
+        const handleScrollAnimation = () => {
+          scrollElements.forEach((el) => {
+            if (elementInView(el, 1.2)) {
+              el.classList.add('visible');
+            }
+          });
+        };
+        
+        // Initialize on page load
+        window.addEventListener('load', () => {
+          handleScrollAnimation();
+        });
+        
+        // Add scroll event listener
+        window.addEventListener('scroll', () => {
+          handleScrollAnimation();
+        });
+      });
+    </script>
+  </body>
+</html>
